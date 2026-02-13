@@ -1,0 +1,84 @@
+body {
+  background-color: rgb(237, 239, 241);
+  font-family: "lexend deca", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container{
+    display: flex;
+    max-width: 900px;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.card {
+
+    padding: 40px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card img {
+width: 70px; 
+margin-bottom: 20px;
+
+}
+
+.card h2 {
+    font-size: 32px;
+    font-family: 'big shoulders display' , cursive;
+    margin-bottom: 5px;
+}
+
+.card p {
+    margin-top: 5px;
+    font-size: 15px;
+    line-height:1.6 px;
+}
+
+.card button {
+font-weight: bold;
+background-color: white;
+border-radius: 25px;
+padding: 12px  25px;
+border: none;
+cursor: pointer;
+}
+
+/* colum colors */
+
+.sedan{
+  background-color: hsl(31, 77%, 52%);  
+}
+
+.suv{
+background-color: hsl(184, 100%, 22%);
+}
+
+.luxury{
+    background-color: hsl(179, 100%, 13%);
+}
+
+.sedan button{
+ color:hsl(31, 77%, 52%) ;
+}
+
+.suv button{
+    color: hsl(184, 100%, 22%);;
+}
+
+.luxury button{
+color: hsl(179, 100%, 13%);
+}
+ 
+.card button:hover {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+}
